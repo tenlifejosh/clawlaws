@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Generated output (user's personal CLAWLAWS.md — don't commit someone's personal laws)
+# Uncomment if you want to keep CLAWLAWS.md private:
+# CLAWLAWS.md
+
+# Package artifacts
+*.zip
+clawlaws-package/
+clawlaws-product/
+publish_both.py
